@@ -1,0 +1,39 @@
+.btn {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+/* Remove default spacing */
+body {
+  margin: 0;
+}
+
+/* Root variable */
+:root {
+  --primary-color: #6200ee;
+}
+
+/* Header */
+.header {
+  width: 100%;                  /* full width */
+  background-color: var(--primary-color);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  width: 100%;                  /* full width */
+  background-color: var(--primary-color);
+  color: white;
+  padding: 20px;
+  text-align: center;
+
+  position: fixed;              /* stick to bottom */
+  bottom: 0;
+  left: 0;
+}
